@@ -1,1 +1,1 @@
-Give every daily check-in a 'streak shard' that players collect, and let seven shards forge a limited-edition badge, so each check-in is visible progress toward a mint.
+Give every new player a starter badge that only activates on their first check-in and grows rarer with each consecutive day, so the badge itself pulls them back every day.

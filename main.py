@@ -3,14 +3,18 @@
 
 Writes one sentence to /output/entry.txt as UTF-8.
 No network access; reads nothing outside this repository.
+
+v2 idea: a starter badge that only activates on the first check-in
+and grows rarer with each consecutive day, so the badge itself
+pulls new players back daily.
 """
 
 import os
 
 SENTENCE = (
-    "Give every daily check-in a 'streak shard' that players collect, "
-    "and let seven shards forge a limited-edition badge, "
-    "so each check-in is visible progress toward a mint."
+    "Give every new player a starter badge that only activates "
+    "on their first check-in and grows rarer with each consecutive "
+    "day, so the badge itself pulls them back every day."
 )
 
 
