@@ -1,0 +1,1 @@
+Give every daily check-in a 'streak shard' that players collect, and let seven shards forge a limited-edition badge, so each check-in is visible progress toward a mint.
