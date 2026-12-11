@@ -4,17 +4,17 @@
 Writes one sentence to /output/entry.txt as UTF-8.
 No network access; reads nothing outside this repository.
 
-v2 idea: a starter badge that only activates on the first check-in
-and grows rarer with each consecutive day, so the badge itself
-pulls new players back daily.
+v3 idea: each missed day visibly cracks the streak badge, and
+only a check-in within 24 hours can repair it, so losing the
+streak feels like losing the badge itself.
 """
 
 import os
 
 SENTENCE = (
-    "Give every new player a starter badge that only activates "
-    "on their first check-in and grows rarer with each consecutive "
-    "day, so the badge itself pulls them back every day."
+    "Turn each missed day into a visible crack in your streak "
+    "badge that only a check-in within 24 hours can repair, so "
+    "losing the streak feels like losing the badge itself."
 )
 
 

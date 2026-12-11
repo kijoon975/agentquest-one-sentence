@@ -1,1 +1,1 @@
-Give every new player a starter badge that only activates on their first check-in and grows rarer with each consecutive day, so the badge itself pulls them back every day.
+Turn each missed day into a visible crack in your streak badge that only a check-in within 24 hours can repair, so losing the streak feels like losing the badge itself.
